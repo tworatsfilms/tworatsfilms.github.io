@@ -253,6 +253,8 @@ h2 {
   user-select: all;
 }
 .upi-name strong { color: #9a3412; }
+.or-option { margin: 18px 0 0; font-family: Arial, sans-serif; font-size: 12px; line-height: 1.5; max-width: 220px; }
+.or-option .button { margin: 6px 0 8px; padding: 12px 18px; }
 
 .producer-note {
   margin-top: 42px;
